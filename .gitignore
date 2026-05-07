@@ -1,0 +1,11 @@
+# Node
+client/node_modules/
+client/.next/
+
+# Python
+server/venv/
+server/__pycache__/
+server/db.sqlite3
+
+# OS
+.DS_Store
